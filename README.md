@@ -21,26 +21,26 @@ Mark: [FORKED] = copy is in this account. Others are links to the original.
 - **faster-whisper** (MIT) [FORKED]. Same as Whisper but faster and uses less memory. https://github.com/SYSTRAN/faster-whisper
 
 ## 4. Screen recording
-- **OBS Studio** (GPL-2.0). The standard free tool to record your screen and stream. https://github.com/obsproject/obs-studio
+- **OBS Studio** (GPL-2.0) [FORKED]. The standard free tool to record your screen and stream. https://github.com/obsproject/obs-studio
 
 ## 5. Audio and voice
-- **Silero VAD** (MIT). Finds where people are speaking in audio. Good for cleaning and cutting. https://github.com/snakers4/silero-vad
+- **Silero VAD** (MIT) [FORKED]. Finds where people are speaking in audio. Good for cleaning and cutting. https://github.com/snakers4/silero-vad
 - **Chatterbox** (MIT). Text to speech that sounds natural. Make voice-overs. https://github.com/resemble-ai/chatterbox
 
 ## 6. Thumbnails and cover art
 - **Satori** (MPL-2.0). Turn HTML and CSS into an image. Make thumbnails from a template. https://github.com/vercel/satori
 
 ## 7. Slides and lessons
-- **Marp CLI** (MIT). Write slides in Markdown, export to PDF or PowerPoint. https://github.com/marp-team/marp-cli
-- **Slidev** (MIT). Nice slides from Markdown, with code and animation. https://github.com/slidevjs/slidev
+- **Marp CLI** (MIT) [FORKED]. Write slides in Markdown, export to PDF or PowerPoint. https://github.com/marp-team/marp-cli
+- **Slidev** (MIT) [FORKED]. Nice slides from Markdown, with code and animation. https://github.com/slidevjs/slidev
 
 ## 8. Whiteboard and diagrams
-- **Excalidraw** (MIT). Hand-drawn whiteboard for explaining ideas. https://github.com/excalidraw/excalidraw
-- **Mermaid** (MIT). Make flowcharts and diagrams from simple text. https://github.com/mermaid-js/mermaid
+- **Excalidraw** (MIT) [FORKED]. Hand-drawn whiteboard for explaining ideas. https://github.com/excalidraw/excalidraw
+- **Mermaid** (MIT) [FORKED]. Make flowcharts and diagrams from simple text. https://github.com/mermaid-js/mermaid
 
 ## 9. PDF and documents
-- **Docling** (MIT). Convert PDF and Word files to clean text or Markdown. https://github.com/docling-project/docling
-- **PDF.js** (Apache-2.0). Open and read PDF files in the browser. https://github.com/mozilla/pdf.js
+- **Docling** (MIT) [FORKED]. Convert PDF and Word files to clean text or Markdown. https://github.com/docling-project/docling
+- **PDF.js** (Apache-2.0) [FORKED]. Open and read PDF files in the browser. https://github.com/mozilla/pdf.js
 - **Pandoc** (GPL-2.0). Convert between document types: Markdown, Word, PDF, HTML. https://github.com/jgm/pandoc
 
 ## 10. Notes, quiz and flashcards
